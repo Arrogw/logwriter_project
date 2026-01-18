@@ -1,0 +1,11 @@
+[Unit]
+Descritption=Log Writer Service
+After=local-fs.target
+
+[Service]
+ExecStart=/opt/log-writer/log_script.sh
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
